@@ -1,3 +1,12 @@
-Welcome to the PierwszaApka wiki!
+Nazwa Aplikacji: User Follower
 
-Nasza pierwsza aplikacja, narazie jesteśmy na początku naszej podróży z Androidem.
+Działanie: 
+Aplikacja ma służyć śledzeniu użytkowników zalogowanych do niej, wykorzystując sygnał GPS i WiFi/Transmisja Danych. 
+
+Autorzy:
+Magdalena Kaniewska
+Michał Michalak
+Hubert Ścibor
+
+Wojskowa Akademia Techniczna
+
