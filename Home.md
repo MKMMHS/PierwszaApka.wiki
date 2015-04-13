@@ -9,7 +9,7 @@ Aplikacja ma służyć śledzeniu użytkowników zalogowanych do niej, wykorzyst
 
 
 Autorzy:
-Magdalena Kaniewska\n
+Magdalena Kaniewska[\n]
 Michał Michalak\n
 Hubert Ścibor\n
 
