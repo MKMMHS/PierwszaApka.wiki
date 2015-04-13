@@ -1,4 +1,4 @@
-Nazwa Aplikacji: User Follower
+``Nazwa Aplikacji: User Follower
 
 Działanie: 
 Aplikacja ma służyć śledzeniu użytkowników zalogowanych do niej, wykorzystując sygnał GPS i WiFi/Transmisja Danych. 
@@ -9,9 +9,10 @@ Aplikacja ma służyć śledzeniu użytkowników zalogowanych do niej, wykorzyst
 
 
 Autorzy:
-Magdalena Kaniewska[\n]
-Michał Michalak\n
-Hubert Ścibor\n
+<p>
+"Magdalena Kaniewska"\n </p>
+Michał Michalak
+Hubert Ścibor
 
 Wojskowa Akademia Techniczna
 
