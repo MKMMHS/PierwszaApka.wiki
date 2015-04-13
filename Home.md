@@ -9,9 +9,9 @@ Aplikacja ma służyć śledzeniu użytkowników zalogowanych do niej, wykorzyst
 
 
 Autorzy:
-Magdalena Kaniewska
-Michał Michalak
-Hubert Ścibor
+Magdalena Kaniewska\n
+Michał Michalak\n
+Hubert Ścibor\n
 
 Wojskowa Akademia Techniczna
 
