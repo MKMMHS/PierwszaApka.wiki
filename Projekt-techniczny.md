@@ -16,7 +16,7 @@ MongoDB - wspiera przechowywanie współrzędnych i wyszukiwanie rekordów na po
 
  - [MongoDB](https://www.mongodb.org/)
  - [Mongo](https://mongodb.github.io/node-mongodb-native/api-articles/nodekoarticle1.html)
- - [Github](https://github.com/mongodb/mongo)
+ - [GitHub](https://github.com/mongodb/mongo)
 
 
 
