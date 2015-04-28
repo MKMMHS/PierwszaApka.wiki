@@ -25,6 +25,12 @@ Biblioteka ta pozwala na zapis ostatniej znanej lokalizacji czy aktualnej lokali
  - [Android-ReactiveLocation](https://github.com/mcharmas/Android-ReactiveLocation)
 
 
+## Geocoder
+
+Biblioteka dodająca funkcje zmiany adresu na współrzędne 
+
+- [Geocoder](https://github.com/geocoder-php/Geocoder)
+
 
 
 
