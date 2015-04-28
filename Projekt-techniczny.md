@@ -1,5 +1,5 @@
-# Wykorzystane technologie
-
+# Wykorzystane technologie i biblioteki
+ 
 ##  Google Maps Android API v2
 
 * [Maps Android API v2](https://developers.google.com/maps/documentation/android/)
