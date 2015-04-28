@@ -1,4 +1,4 @@
-**Google Maps Android API **
+# **Google Maps Android API **
 
 [Maps Android API v2](http://googlemaps.github.io/android-maps-utils/)
 
