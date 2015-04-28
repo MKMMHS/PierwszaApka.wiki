@@ -18,6 +18,14 @@ MongoDB - wspiera przechowywanie współrzędnych i wyszukiwanie rekordów na po
  - [Mongo](https://mongodb.github.io/node-mongodb-native/api-articles/nodekoarticle1.html)
  - [GitHub](https://github.com/mongodb/mongo)
 
+## Android Reactive Location
+
+Biblioteka ta pozwala na zapis ostatniej znanej lokalizacji, zapis aktualnej lokalizacji, 
+
+ - [Android-ReactiveLocation](https://github.com/mcharmas/Android-ReactiveLocation)
+
+
+
 
 
 
