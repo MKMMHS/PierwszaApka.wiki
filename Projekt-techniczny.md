@@ -10,3 +10,12 @@
     - Polylines do rysowania ścieżek --> [Polylines](https://developers.google.com/maps/documentation/android/shapes#polylines)
 , [Polylines 2](https://developer.android.com/reference/com/google/android/gms/maps/model/Polyline.html
 
+## Baza danych
+
+MongoDB - wspiera przechowywanie współrzędnych i wyszukiwanie rekordów na podstawie ich pozycji
+
+ - [MongoDB](https://www.mongodb.org/)
+ - [Mongo](https://mongodb.github.io/node-mongodb-native/api-articles/nodekoarticle1.html)
+
+
+
