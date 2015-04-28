@@ -4,8 +4,6 @@
 
 * [Maps Android API v2](https://developers.google.com/maps/documentation/android/)
 
-* [android maps ](https://github.com/googlemaps/hellomap-android)
-
 * [utility library](http://googlemaps.github.io/android-maps-utils/) --> Ta biblioteka Open-source zawiera klasy, które są użyteczne dla aplikacji korzystającej z interfejsu API Google Maps
 
     - Markery do zaznaczania pozycji   --> [Markers](https://developers.google.com/maps/documentation/android/marker)
