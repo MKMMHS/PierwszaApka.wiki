@@ -23,14 +23,15 @@ MongoDB - wspiera przechowywanie współrzędnych i wyszukiwanie rekordów na po
 Biblioteka ta pozwala na zapis ostatniej znanej lokalizacji czy aktualnej lokalizacji, 
 
  - [Android-ReactiveLocation](https://github.com/mcharmas/Android-ReactiveLocation)
- - 
+ 
 
 
 ## Geocoder
 
 Biblioteka dodająca funkcje zmiany adresu na współrzędne 
 
-- [Geocoder](https://github.com/geocoder-php/Geocoder)
+ - [Geocoding Strategies](https://developers.google.com/maps/articles/geocodestrat)
+ - [Geocoding Services](https://developers.google.com/maps/documentation/javascript/geocoding)
 
 
 
