@@ -20,7 +20,7 @@ MongoDB - wspiera przechowywanie współrzędnych i wyszukiwanie rekordów na po
 
 ## Android Reactive Location
 
-Biblioteka ta pozwala na zapis ostatniej znanej lokalizacji, zapis aktualnej lokalizacji, 
+Biblioteka ta pozwala na zapis ostatniej znanej lokalizacji czy aktualnej lokalizacji, 
 
  - [Android-ReactiveLocation](https://github.com/mcharmas/Android-ReactiveLocation)
 
