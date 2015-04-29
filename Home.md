@@ -7,6 +7,13 @@ Aplikacja ma służyć śledzeniu użytkowników zalogowanych do niej, wykorzyst
 
 ![Szkic GUI aplikacji](http://images66.fotosik.pl/791/0384009ad55e2f92.jpg)
 
+![Diagram Zaloguj / Zarejestruj się](https://github.com/MKMMHS/PierwszaApka/blob/master/app/src/main/res/mipmap-xxhdpi/Bez%C2%A0tytu%C5%82u.png?raw=true)
+
+![Diagram sledzenie](https://github.com/MKMMHS/PierwszaApka/blob/master/app/src/main/res/mipmap-xxhdpi/sledz_urzytkownikow.png?raw=true)
+
+![Diagram edycji profilu](https://github.com/MKMMHS/PierwszaApka/blob/master/app/src/main/res/mipmap-xxhdpi/edytuj_profil.png?raw=true)
+
+
 
 Autorzy:
 <p>Magdalena Kaniewska</p>
