@@ -13,7 +13,7 @@
 ## Google Maps Android Marker ClusteringUtility
 
 * [Google Maps Android Marker ClusteringUtility]
-https://developers.google.com/maps/documentation/android/utility/marker-clustering)
+(https://developers.google.com/maps/documentation/android/utility/marker-clustering)
 
 ## Baza danych
 
