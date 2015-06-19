@@ -33,6 +33,15 @@ Biblioteka dodająca funkcje zmiany adresu na współrzędne
  - [Geocoding Strategies](https://developers.google.com/maps/articles/geocodestrat)
  - [Geocoding Services](https://developers.google.com/maps/documentation/javascript/geocoding)
 
+## Marker
+
+`      Marker marker = mMap.addMarker(new MarkerOptions()
+.position(new LatLng(a, b))
+.title(Name)
+.snippet("Phone")
+.icon(BitmapDescriptorFactory.fromResource(R.mipmap.ic_launcher)));
+`
+
 ## Info window
 
 Deklaracja zmiennych pod info window.
