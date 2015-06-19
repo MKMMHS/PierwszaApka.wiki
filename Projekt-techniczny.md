@@ -10,6 +10,11 @@
     - Polylines do rysowania ścieżek --> [Polylines](https://developers.google.com/maps/documentation/android/shapes#polylines),
 [Polylines 2](https://developer.android.com/reference/com/google/android/gms/maps/model/Polyline.html)
 
+## Google Maps Android Marker ClusteringUtility
+
+* [Google Maps Android Marker ClusteringUtility]
+https://developers.google.com/maps/documentation/android/utility/marker-clustering)
+
 ## Baza danych
 
 MongoDB - wspiera przechowywanie współrzędnych i wyszukiwanie rekordów na podstawie ich pozycji
